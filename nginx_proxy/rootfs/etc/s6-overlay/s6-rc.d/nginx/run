@@ -7,7 +7,7 @@
 
 set -e
 
-QUIC_PORT="$(bashio::addon.port '443/udp')"
+QUIC_PORT="$(bashio::app.port '443/udp')"
 if [[ -z "$QUIC_PORT" ]]; then
   QUIC_PORT=null
 fi
