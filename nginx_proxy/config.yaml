@@ -44,3 +44,4 @@ schema:
     servers: str
   real_ip_from:
     - str
+supervisor_api_tcp: false
